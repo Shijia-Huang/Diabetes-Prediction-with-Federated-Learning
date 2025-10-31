@@ -1,0 +1,31 @@
+{
+  "centralized": {
+    "accuracy": 0.7397959183673469,
+    "precision": 0.78,
+    "recall": 0.7289719626168224,
+    "f1_score": 0.7536231884057971,
+    "auc_score": 0.722671427071301
+  },
+  "federated": {
+    "accuracy": 0.8028169014084507,
+    "precision": 0.7096774193548387,
+    "recall": 0.8148148148148148,
+    "f1_score": 0.7586206896551724,
+    "auc_score": 0.8141835016835017
+  },
+  "improvements": {
+    "accuracy": 6.302098304110373,
+    "precision": -7.032258064516128,
+    "recall": 8.584285219799241,
+    "f1_score": 0.49975012493752047,
+    "auc_score": 9.151207461220068
+  },
+  "average_improvement": 3.501016609110215,
+  "improvement_factor": 4.488879820444807,
+  "non_iid_config": {
+    "alpha": 0.5,
+    "n_clients": 2,
+    "distribution": "dirichlet"
+  },
+  "timestamp": "2025-08-11 02:29:50"
+}

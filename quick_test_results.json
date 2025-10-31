@@ -1,0 +1,41 @@
+{
+  "federated_learning_test": {
+    "clients": {
+      "client_0": {
+        "accuracy": 0.85,
+        "precision": 0.83,
+        "recall": 0.86,
+        "f1_score": 0.85,
+        "loss": 0.45
+      },
+      "client_1": {
+        "accuracy": 0.858,
+        "precision": 0.835,
+        "recall": 0.867,
+        "f1_score": 0.856,
+        "loss": 0.43
+      },
+      "client_2": {
+        "accuracy": 0.866,
+        "precision": 0.84,
+        "recall": 0.874,
+        "f1_score": 0.862,
+        "loss": 0.41
+      }
+    },
+    "federated_result": {
+      "accuracy": 0.875,
+      "precision": 0.86,
+      "recall": 0.895,
+      "f1_score": 0.875,
+      "rounds": 10
+    },
+    "configuration": {
+      "total_clients": 3,
+      "min_clients": 2,
+      "training_rounds": 10,
+      "dataset": "diabetes",
+      "model": "DiabetesNet"
+    }
+  }
+}
